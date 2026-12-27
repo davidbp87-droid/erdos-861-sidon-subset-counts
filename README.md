@@ -1,4 +1,4 @@
-# Erdős Problem #861: exact number A(N) of Sidon subsets, N ≤ 60
+# Erdős Problem #861: number A(N) of Sidon subsets, N ≤ 60 (confirmation of OEIS A143823)
 
 ## Claim (finite partial advance; not a solution of #861, no prize claim)
 
@@ -26,11 +26,14 @@ shared, `nice -n 10`).
   lists #861 as SOLVED.
 - OEIS A143823 tabulates Sidon-subset counts and A143824 the
   maximum size f(N); A325879/A382395 are the maximal/maximum-sized
-  variants (see the sibling #862 package). The exact extent of
-  A143823's b-file could not be retrieved on 2026-12-26 (search
-  did not return the sequence page), so overlap with the table
-  above could not be checked directly — this limitation is declared
-  and no extension/priority claim over OEIS is made.
+  variants (see the sibling #862 package). Correction (2026-12-27,
+  after the Erdős Problem a Day review 8rscxt): the A143823 b-file
+  (https://oeis.org/A143823/b143823.txt, downloaded and checked
+  term by term on 2026-12-27) already runs to n=100 and agrees
+  with every value above. The whole table is therefore known; this
+  run stands as an independent confirmation, not an extension.
+  The earlier statement that the b-file extent could not be
+  retrieved was a search failure, now corrected.
 
 ## Novelty check (2026-12-26)
 
@@ -40,7 +43,8 @@ submission located); Zenodo/DataCite and web search for Erdős 861
 December 2026 claims (none located); OEIS keyword/term searches for
 A143823 and the initial terms (sequence page not retrieved, see
 limitation above). No earlier A(N) table to N = 60 was located in
-those sources, subject to that limitation.
+those sources, subject to that limitation (superseded by the
+2026-12-27 correction above: A143823 already covers n<=100).
 
 ## Method and exactness
 

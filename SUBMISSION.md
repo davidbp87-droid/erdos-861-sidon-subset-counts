@@ -10,8 +10,9 @@
 Exact A(N), number of Sidon subsets of {1,…,N} including empty,
 for N ≤ 60; A(60) = 58779855. #861 is already settled
 asymptotically (Saxton–Thomason; Kohayakawa et al.); finite table
-only. OEIS A143823 b-file extent could not be retrieved; declared
-in README, no priority claim over OEIS.
+only. Correction 2026-12-27: OEIS A143823's b-file runs to n=100
+and agrees term by term (checked directly); this table is a
+confirmation of known values, not an extension.
 
 Claim, exactness, prior work and novelty check: see README.md.
 Verification: `./run.sh` (includes negative controls).
